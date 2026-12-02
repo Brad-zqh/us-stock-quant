@@ -1,5 +1,5 @@
 {
-  "cash": 14902.702007136735,
+  "cash": 12996.248203128638,
   "start_cash": 100000.0,
   "positions": {
     "MU": {
@@ -18,18 +18,18 @@
       "name": "英伟达 Nvidia"
     },
     "CRWD": {
-      "shares": 22.283408563744857,
-      "avg_cost": 236.68817767636338,
+      "shares": 27.302185740202642,
+      "avg_cost": 237.15910024389524,
       "name": "CrowdStrike"
     },
     "SNOW": {
-      "shares": 23.01245306965999,
+      "shares": 20.06750555942057,
       "avg_cost": 314.67876478268374,
       "name": "Snowflake"
     },
     "ANET": {
-      "shares": 32.92858707542788,
-      "avg_cost": 191.03820900516374,
+      "shares": 33.29408630590876,
+      "avg_cost": 191.12429547507116,
       "name": "Arista 网络"
     },
     "AMD": {
@@ -43,8 +43,8 @@
       "name": "希捷 Seagate"
     },
     "NET": {
-      "shares": 17.766665156318712,
-      "avg_cost": 316.9017412076375,
+      "shares": 18.981778906509902,
+      "avg_cost": 317.73894332210034,
       "name": "Cloudflare"
     },
     "WDC": {
@@ -73,8 +73,8 @@
       "name": "微软 Microsoft"
     },
     "PLTR": {
-      "shares": 42.13811044478297,
-      "avg_cost": 176.2969257603525,
+      "shares": 48.18609085161789,
+      "avg_cost": 177.24367911290818,
       "name": "Palantir"
     }
   },
@@ -17722,6 +17722,61 @@
       "amount": 700.24,
       "pnl": 0.0,
       "reason": "综合分 65.1 ≥ 58, 建/加仓至 7%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-02 21:35",
+      "code": "SNOW",
+      "name": "Snowflake",
+      "side": "SELL",
+      "shares": 2.945,
+      "price": 298.75,
+      "amount": 879.8,
+      "pnl": -46.91,
+      "reason": "再平衡减仓至目标权重 7%"
+    },
+    {
+      "date": "2026-12-02 21:35",
+      "code": "PLTR",
+      "name": "Palantir",
+      "side": "BUY",
+      "shares": 6.048,
+      "price": 183.84,
+      "amount": 1111.86,
+      "pnl": 0.0,
+      "reason": "综合分 72.8 ≥ 58, 建/加仓至 10%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-02 21:35",
+      "code": "ANET",
+      "name": "Arista 网络",
+      "side": "BUY",
+      "shares": 0.365,
+      "price": 198.88,
+      "amount": 72.69,
+      "pnl": 0.0,
+      "reason": "综合分 69.2 ≥ 58, 建/加仓至 7%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-02 21:35",
+      "code": "CRWD",
+      "name": "CrowdStrike",
+      "side": "BUY",
+      "shares": 5.019,
+      "price": 239.25,
+      "amount": 1200.74,
+      "pnl": 0.0,
+      "reason": "综合分 63.0 ≥ 58, 建/加仓至 7%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-02 21:35",
+      "code": "NET",
+      "name": "Cloudflare",
+      "side": "BUY",
+      "shares": 1.215,
+      "price": 329.98,
+      "amount": 400.96,
+      "pnl": 0.0,
+      "reason": "综合分 66.3 ≥ 58, 建/加仓至 7%(🔴 Risk-Off 防御)"
     }
   ],
   "equity_curve": [
@@ -18366,8 +18421,14 @@
       "total": 89506.31,
       "cash": 14902.7,
       "invested": 74603.6
+    },
+    {
+      "date": "2026-12-02",
+      "total": 89480.11,
+      "cash": 12996.25,
+      "invested": 76483.86
     }
   ],
   "created": "2026-07-02 12:20",
-  "last_run": "2026-12-01 21:35"
+  "last_run": "2026-12-02 21:35"
 }
