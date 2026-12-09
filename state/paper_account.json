@@ -1,5 +1,5 @@
 {
-  "cash": 4383.587245780903,
+  "cash": 4232.44903691142,
   "start_cash": 100000.0,
   "positions": {
     "MU": {
@@ -8,8 +8,8 @@
       "name": "美光科技 Micron"
     },
     "AAPL": {
-      "shares": 41.06482969099767,
-      "avg_cost": 346.9346203010929,
+      "shares": 43.312489012324676,
+      "avg_cost": 347.2114940502818,
       "name": "苹果 Apple"
     },
     "NVDA": {
@@ -18,12 +18,12 @@
       "name": "英伟达 Nvidia"
     },
     "CRWD": {
-      "shares": 29.96315615126842,
-      "avg_cost": 241.22892562893585,
+      "shares": 30.60907289846328,
+      "avg_cost": 241.33741316437903,
       "name": "CrowdStrike"
     },
     "SNOW": {
-      "shares": 23.196874900335533,
+      "shares": 23.018462507833135,
       "avg_cost": 312.46649283741857,
       "name": "Snowflake"
     },
@@ -43,7 +43,7 @@
       "name": "希捷 Seagate"
     },
     "NET": {
-      "shares": 19.333779854811258,
+      "shares": 18.31011061306312,
       "avg_cost": 323.79229338061486,
       "name": "Cloudflare"
     },
@@ -68,12 +68,12 @@
       "name": "博通 Broadcom"
     },
     "MSFT": {
-      "shares": 26.263551048420453,
+      "shares": 26.061574260153268,
       "avg_cost": 497.9369182256788,
       "name": "微软 Microsoft"
     },
     "PLTR": {
-      "shares": 55.5653904078007,
+      "shares": 53.987543944815236,
       "avg_cost": 177.36399499099747,
       "name": "Palantir"
     }
@@ -18019,6 +18019,72 @@
       "amount": 933.43,
       "pnl": 0.0,
       "reason": "综合分 60.2 ≥ 58, 建/加仓至 8%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-09 21:31",
+      "code": "SNOW",
+      "name": "Snowflake",
+      "side": "SELL",
+      "shares": 0.178,
+      "price": 292.24,
+      "amount": 52.14,
+      "pnl": -3.61,
+      "reason": "再平衡减仓至目标权重 8%"
+    },
+    {
+      "date": "2026-12-09 21:31",
+      "code": "NET",
+      "name": "Cloudflare",
+      "side": "SELL",
+      "shares": 1.024,
+      "price": 349.6,
+      "amount": 357.87,
+      "pnl": 26.42,
+      "reason": "再平衡减仓至目标权重 7%"
+    },
+    {
+      "date": "2026-12-09 21:31",
+      "code": "MSFT",
+      "name": "微软 Microsoft",
+      "side": "SELL",
+      "shares": 0.202,
+      "price": 457.89,
+      "amount": 92.48,
+      "pnl": -8.09,
+      "reason": "再平衡减仓至目标权重 14%"
+    },
+    {
+      "date": "2026-12-09 21:31",
+      "code": "PLTR",
+      "name": "Palantir",
+      "side": "SELL",
+      "shares": 1.578,
+      "price": 188.41,
+      "amount": 297.28,
+      "pnl": 17.43,
+      "reason": "再平衡减仓至目标权重 12%"
+    },
+    {
+      "date": "2026-12-09 21:31",
+      "code": "AAPL",
+      "name": "苹果 Apple",
+      "side": "BUY",
+      "shares": 2.248,
+      "price": 352.27,
+      "amount": 791.78,
+      "pnl": 0.0,
+      "reason": "综合分 59.5 ≥ 58, 建/加仓至 17%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-09 21:31",
+      "code": "CRWD",
+      "name": "CrowdStrike",
+      "side": "BUY",
+      "shares": 0.646,
+      "price": 246.37,
+      "amount": 159.13,
+      "pnl": 0.0,
+      "reason": "综合分 72.1 ≥ 58, 建/加仓至 9%(🔴 Risk-Off 防御)"
     }
   ],
   "equity_curve": [
@@ -18693,8 +18759,14 @@
       "total": 88873.57,
       "cash": 4383.59,
       "invested": 84489.98
+    },
+    {
+      "date": "2026-12-09",
+      "total": 88367.47,
+      "cash": 4232.45,
+      "invested": 84135.02
     }
   ],
   "created": "2026-07-02 12:20",
-  "last_run": "2026-12-08 21:32"
+  "last_run": "2026-12-09 21:31"
 }
