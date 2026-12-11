@@ -1,5 +1,5 @@
 {
-  "cash": 7304.1576111806635,
+  "cash": 8997.000181110132,
   "start_cash": 100000.0,
   "positions": {
     "MU": {
@@ -18,7 +18,7 @@
       "name": "英伟达 Nvidia"
     },
     "CRWD": {
-      "shares": 25.772399466404508,
+      "shares": 22.05875269884286,
       "avg_cost": 241.33741316437903,
       "name": "CrowdStrike"
     },
@@ -28,8 +28,8 @@
       "name": "Snowflake"
     },
     "ANET": {
-      "shares": 37.12472948605335,
-      "avg_cost": 192.13109003385082,
+      "shares": 38.59622250502083,
+      "avg_cost": 192.03306633145436,
       "name": "Arista 网络"
     },
     "AMD": {
@@ -43,7 +43,7 @@
       "name": "希捷 Seagate"
     },
     "NET": {
-      "shares": 15.955238165978265,
+      "shares": 11.272350762617172,
       "avg_cost": 323.79229338061486,
       "name": "Cloudflare"
     },
@@ -63,8 +63,8 @@
       "name": "科磊 KLA"
     },
     "AVGO": {
-      "shares": 14.561298638425642,
-      "avg_cost": 354.1172911511776,
+      "shares": 15.520776640053176,
+      "avg_cost": 353.91221896498865,
       "name": "博通 Broadcom"
     },
     "MSFT": {
@@ -18129,6 +18129,50 @@
       "amount": 143.12,
       "pnl": 2.77,
       "reason": "再平衡减仓至目标权重 11%"
+    },
+    {
+      "date": "2026-12-11 21:31",
+      "code": "CRWD",
+      "name": "CrowdStrike",
+      "side": "SELL",
+      "shares": 3.714,
+      "price": 231.4,
+      "amount": 859.34,
+      "pnl": -36.9,
+      "reason": "再平衡减仓至目标权重 6%"
+    },
+    {
+      "date": "2026-12-11 21:31",
+      "code": "NET",
+      "name": "Cloudflare",
+      "side": "SELL",
+      "shares": 4.683,
+      "price": 309.43,
+      "amount": 1449.03,
+      "pnl": -67.26,
+      "reason": "再平衡减仓至目标权重 4%"
+    },
+    {
+      "date": "2026-12-11 21:31",
+      "code": "ANET",
+      "name": "Arista 网络",
+      "side": "BUY",
+      "shares": 1.471,
+      "price": 189.56,
+      "amount": 278.94,
+      "pnl": 0.0,
+      "reason": "综合分 66.6 ≥ 58, 建/加仓至 9%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-11 21:31",
+      "code": "AVGO",
+      "name": "博通 Broadcom",
+      "side": "BUY",
+      "shares": 0.959,
+      "price": 350.8,
+      "amount": 336.58,
+      "pnl": 0.0,
+      "reason": "综合分 61.3 ≥ 58, 建/加仓至 6%(🔴 Risk-Off 防御)"
     }
   ],
   "equity_curve": [
@@ -18815,8 +18859,14 @@
       "total": 85146.93,
       "cash": 7304.16,
       "invested": 77842.77
+    },
+    {
+      "date": "2026-12-11",
+      "total": 85073.25,
+      "cash": 8997.0,
+      "invested": 76076.25
     }
   ],
   "created": "2026-07-02 12:20",
-  "last_run": "2026-12-10 21:32"
+  "last_run": "2026-12-11 21:31"
 }
