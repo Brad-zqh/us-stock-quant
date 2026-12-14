@@ -1,5 +1,5 @@
 {
-  "cash": 8997.000181110132,
+  "cash": 11409.626274113583,
   "start_cash": 100000.0,
   "positions": {
     "MU": {
@@ -18,7 +18,7 @@
       "name": "英伟达 Nvidia"
     },
     "CRWD": {
-      "shares": 22.05875269884286,
+      "shares": 17.774140646539244,
       "avg_cost": 241.33741316437903,
       "name": "CrowdStrike"
     },
@@ -28,7 +28,7 @@
       "name": "Snowflake"
     },
     "ANET": {
-      "shares": 38.59622250502083,
+      "shares": 36.03448030822806,
       "avg_cost": 192.03306633145436,
       "name": "Arista 网络"
     },
@@ -63,7 +63,7 @@
       "name": "科磊 KLA"
     },
     "AVGO": {
-      "shares": 15.520776640053176,
+      "shares": 14.751089225481575,
       "avg_cost": 353.91221896498865,
       "name": "博通 Broadcom"
     },
@@ -73,7 +73,7 @@
       "name": "微软 Microsoft"
     },
     "PLTR": {
-      "shares": 53.196235932627495,
+      "shares": 49.29686494424342,
       "avg_cost": 177.36399499099747,
       "name": "Palantir"
     }
@@ -18173,6 +18173,50 @@
       "amount": 336.58,
       "pnl": 0.0,
       "reason": "综合分 61.3 ≥ 58, 建/加仓至 6%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-14 21:31",
+      "code": "CRWD",
+      "name": "CrowdStrike",
+      "side": "SELL",
+      "shares": 4.285,
+      "price": 227.34,
+      "amount": 974.06,
+      "pnl": -59.97,
+      "reason": "再平衡减仓至目标权重 5%"
+    },
+    {
+      "date": "2026-12-14 21:31",
+      "code": "ANET",
+      "name": "Arista 网络",
+      "side": "SELL",
+      "shares": 2.562,
+      "price": 189.23,
+      "amount": 484.76,
+      "pnl": -7.18,
+      "reason": "再平衡减仓至目标权重 8%"
+    },
+    {
+      "date": "2026-12-14 21:31",
+      "code": "AVGO",
+      "name": "博通 Broadcom",
+      "side": "SELL",
+      "shares": 0.77,
+      "price": 348.12,
+      "amount": 267.94,
+      "pnl": -4.46,
+      "reason": "再平衡减仓至目标权重 6%"
+    },
+    {
+      "date": "2026-12-14 21:31",
+      "code": "PLTR",
+      "name": "Palantir",
+      "side": "SELL",
+      "shares": 3.899,
+      "price": 175.89,
+      "amount": 685.86,
+      "pnl": -5.75,
+      "reason": "再平衡减仓至目标权重 10%"
     }
   ],
   "equity_curve": [
@@ -18865,8 +18909,14 @@
       "total": 85073.25,
       "cash": 8997.0,
       "invested": 76076.25
+    },
+    {
+      "date": "2026-12-14",
+      "total": 84182.77,
+      "cash": 11409.63,
+      "invested": 72773.15
     }
   ],
   "created": "2026-07-02 12:20",
-  "last_run": "2026-12-11 21:31"
+  "last_run": "2026-12-14 21:31"
 }
