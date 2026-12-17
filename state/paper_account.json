@@ -1,39 +1,39 @@
 {
-  "cash": 4225.016028699361,
+  "cash": 4518.242047511024,
   "start_cash": 100000.0,
   "positions": {
     "MU": {
-      "shares": 5.869117644173773,
+      "shares": 4.780879652225499,
       "avg_cost": 912.8141787014738,
       "name": "美光科技 Micron"
     },
     "AAPL": {
-      "shares": 42.9460914930616,
+      "shares": 42.30045907051891,
       "avg_cost": 347.2114940502818,
       "name": "苹果 Apple"
     },
     "NVDA": {
-      "shares": 36.447029330551956,
+      "shares": 35.89911738326205,
       "avg_cost": 214.2554500302391,
       "name": "英伟达 Nvidia"
     },
     "CRWD": {
-      "shares": 19.301663715481613,
-      "avg_cost": 240.57867055048072,
+      "shares": 24.46240683020003,
+      "avg_cost": 240.68865477584572,
       "name": "CrowdStrike"
     },
     "SNOW": {
-      "shares": 22.823722577072278,
+      "shares": 22.480593138727784,
       "avg_cost": 312.46649283741857,
       "name": "Snowflake"
     },
     "ANET": {
-      "shares": 41.91857058261988,
+      "shares": 39.052870116610414,
       "avg_cost": 192.7667545684913,
       "name": "Arista 网络"
     },
     "AMD": {
-      "shares": 7.424524478137755,
+      "shares": 7.312906505343243,
       "avg_cost": 530.1773931657494,
       "name": "超威 AMD"
     },
@@ -43,12 +43,12 @@
       "name": "希捷 Seagate"
     },
     "NET": {
-      "shares": 13.011619725549666,
-      "avg_cost": 326.7099973822279,
+      "shares": 15.86811832829539,
+      "avg_cost": 333.7917839756597,
       "name": "Cloudflare"
     },
     "WDC": {
-      "shares": 10.086141186530535,
+      "shares": 9.405774910932305,
       "avg_cost": 349.29316420955996,
       "name": "西部数据 WDC"
     },
@@ -63,17 +63,17 @@
       "name": "科磊 KLA"
     },
     "AVGO": {
-      "shares": 16.15873682612077,
-      "avg_cost": 353.56705641323157,
+      "shares": 17.45664003634917,
+      "avg_cost": 356.20521647439915,
       "name": "博通 Broadcom"
     },
     "MSFT": {
-      "shares": 25.841103127357265,
+      "shares": 25.452611614774636,
       "avg_cost": 497.9369182256788,
       "name": "微软 Microsoft"
     },
     "PLTR": {
-      "shares": 55.18189222133998,
+      "shares": 51.837250080488246,
       "avg_cost": 177.57167700932263,
       "name": "Palantir"
     }
@@ -18360,6 +18360,138 @@
       "amount": 3460.29,
       "pnl": 0.0,
       "reason": "综合分 58.7 ≥ 58, 建/加仓至 4%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "MU",
+      "name": "美光科技 Micron",
+      "side": "SELL",
+      "shares": 1.088,
+      "price": 859.81,
+      "amount": 935.68,
+      "pnl": -57.68,
+      "reason": "再平衡减仓至目标权重 5%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "AAPL",
+      "name": "苹果 Apple",
+      "side": "SELL",
+      "shares": 0.646,
+      "price": 328.73,
+      "amount": 212.24,
+      "pnl": -11.93,
+      "reason": "再平衡减仓至目标权重 15%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "NVDA",
+      "name": "英伟达 Nvidia",
+      "side": "SELL",
+      "shares": 0.548,
+      "price": 137.77,
+      "amount": 75.49,
+      "pnl": -41.91,
+      "reason": "再平衡减仓至目标权重 5%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "SNOW",
+      "name": "Snowflake",
+      "side": "SELL",
+      "shares": 0.343,
+      "price": 285.05,
+      "amount": 97.81,
+      "pnl": -9.41,
+      "reason": "再平衡减仓至目标权重 7%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "ANET",
+      "name": "Arista 网络",
+      "side": "SELL",
+      "shares": 2.866,
+      "price": 219.67,
+      "amount": 629.51,
+      "pnl": 77.1,
+      "reason": "再平衡减仓至目标权重 9%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "AMD",
+      "name": "超威 AMD",
+      "side": "SELL",
+      "shares": 0.112,
+      "price": 507.18,
+      "amount": 56.61,
+      "pnl": -2.57,
+      "reason": "再平衡减仓至目标权重 4%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "WDC",
+      "name": "西部数据 WDC",
+      "side": "SELL",
+      "shares": 0.68,
+      "price": 380.03,
+      "amount": 258.56,
+      "pnl": 20.91,
+      "reason": "再平衡减仓至目标权重 4%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "MSFT",
+      "name": "微软 Microsoft",
+      "side": "SELL",
+      "shares": 0.388,
+      "price": 439.2,
+      "amount": 170.63,
+      "pnl": -22.82,
+      "reason": "再平衡减仓至目标权重 12%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "PLTR",
+      "name": "Palantir",
+      "side": "SELL",
+      "shares": 3.345,
+      "price": 194.8,
+      "amount": 651.54,
+      "pnl": 57.62,
+      "reason": "再平衡减仓至目标权重 11%"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "AVGO",
+      "name": "博通 Broadcom",
+      "side": "BUY",
+      "shares": 1.298,
+      "price": 389.05,
+      "amount": 504.95,
+      "pnl": 0.0,
+      "reason": "综合分 64.5 ≥ 58, 建/加仓至 7%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "CRWD",
+      "name": "CrowdStrike",
+      "side": "BUY",
+      "shares": 5.161,
+      "price": 241.1,
+      "amount": 1244.26,
+      "pnl": 0.0,
+      "reason": "综合分 63.8 ≥ 58, 建/加仓至 7%(🔴 Risk-Off 防御)"
+    },
+    {
+      "date": "2026-12-17 21:31",
+      "code": "NET",
+      "name": "Cloudflare",
+      "side": "BUY",
+      "shares": 2.856,
+      "price": 366.05,
+      "amount": 1045.62,
+      "pnl": 0.0,
+      "reason": "综合分 66.6 ≥ 58, 建/加仓至 6%(🔴 Risk-Off 防御)"
     }
   ],
   "equity_curve": [
@@ -19070,8 +19202,14 @@
       "total": 86289.96,
       "cash": 4225.02,
       "invested": 82064.94
+    },
+    {
+      "date": "2026-12-17",
+      "total": 90725.85,
+      "cash": 4518.24,
+      "invested": 86207.61
     }
   ],
   "created": "2026-07-02 12:20",
-  "last_run": "2026-12-16 21:32"
+  "last_run": "2026-12-17 21:31"
 }
